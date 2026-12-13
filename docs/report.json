@@ -1,0 +1,270 @@
+{
+  "environment": "arm64 Darwin, 10 cores, PostgreSQL 18, Java 21",
+  "raceUnordered": {
+    "requests": 10000,
+    "concurrency": 4,
+    "failures": 0,
+    "perSecond": 1392,
+    "p50ms": 2.75,
+    "p99ms": 5.74,
+    "conflicts": 0,
+    "auditProblems": 37,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 1361,
+        "p50ms": 2.8,
+        "p99ms": 5.42,
+        "conflicts": 0,
+        "auditProblems": 21
+      },
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 1392,
+        "p50ms": 2.75,
+        "p99ms": 5.74,
+        "conflicts": 0,
+        "auditProblems": 37
+      },
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 1402,
+        "p50ms": 2.75,
+        "p99ms": 4.86,
+        "conflicts": 0,
+        "auditProblems": 16
+      }
+    ]
+  },
+  "raceOrdered": {
+    "requests": 10000,
+    "concurrency": 4,
+    "failures": 0,
+    "perSecond": 507,
+    "p50ms": 5.53,
+    "p99ms": 31.52,
+    "conflicts": 0,
+    "auditProblems": 0,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 507,
+        "p50ms": 5.53,
+        "p99ms": 31.52,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 434,
+        "p50ms": 8.75,
+        "p99ms": 21.49,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 4,
+        "failures": 0,
+        "perSecond": 1010,
+        "p50ms": 3.73,
+        "p99ms": 7.53,
+        "conflicts": 0,
+        "auditProblems": 0
+      }
+    ]
+  },
+  "spreadOrdered": {
+    "requests": 10000,
+    "concurrency": 32,
+    "failures": 0,
+    "perSecond": 1081,
+    "p50ms": 28.79,
+    "p99ms": 44.32,
+    "conflicts": 0,
+    "auditProblems": 0,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 1051,
+        "p50ms": 29.61,
+        "p99ms": 47.64,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 1093,
+        "p50ms": 28.25,
+        "p99ms": 44.46,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 1081,
+        "p50ms": 28.79,
+        "p99ms": 44.32,
+        "conflicts": 0,
+        "auditProblems": 0
+      }
+    ]
+  },
+  "spreadUnordered": {
+    "requests": 10000,
+    "concurrency": 32,
+    "failures": 0,
+    "perSecond": 3339,
+    "p50ms": 9.28,
+    "p99ms": 17.02,
+    "conflicts": 0,
+    "auditProblems": 5,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 3360,
+        "p50ms": 9.09,
+        "p99ms": 17.72,
+        "conflicts": 0,
+        "auditProblems": 1
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 3339,
+        "p50ms": 9.28,
+        "p99ms": 17.02,
+        "conflicts": 0,
+        "auditProblems": 5
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 3175,
+        "p50ms": 9.69,
+        "p99ms": 19.19,
+        "conflicts": 0,
+        "auditProblems": 0
+      }
+    ]
+  },
+  "hotOptimistic": {
+    "requests": 10000,
+    "concurrency": 32,
+    "failures": 376,
+    "perSecond": 170,
+    "p50ms": 94.9,
+    "p99ms": 862.23,
+    "conflicts": 154038,
+    "auditProblems": 0,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 349,
+        "perSecond": 176,
+        "p50ms": 87.29,
+        "p99ms": 858.65,
+        "conflicts": 151739,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 353,
+        "perSecond": 170,
+        "p50ms": 92.07,
+        "p99ms": 870.57,
+        "conflicts": 154107,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 376,
+        "perSecond": 170,
+        "p50ms": 94.9,
+        "p99ms": 862.23,
+        "conflicts": 154038,
+        "auditProblems": 0
+      }
+    ]
+  },
+  "hotLocked": {
+    "requests": 10000,
+    "concurrency": 32,
+    "failures": 0,
+    "perSecond": 721,
+    "p50ms": 42.95,
+    "p99ms": 68.94,
+    "conflicts": 0,
+    "auditProblems": 0,
+    "runs": [
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 721,
+        "p50ms": 42.95,
+        "p99ms": 68.94,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 716,
+        "p50ms": 42.6,
+        "p99ms": 70.04,
+        "conflicts": 0,
+        "auditProblems": 0
+      },
+      {
+        "requests": 10000,
+        "concurrency": 32,
+        "failures": 0,
+        "perSecond": 727,
+        "p50ms": 42.7,
+        "p99ms": 66.34,
+        "conflicts": 0,
+        "auditProblems": 0
+      }
+    ]
+  },
+  "longStream": [
+    {
+      "snapshotEvery": 0,
+      "streamEvents": 20000,
+      "p50ms": 17.95
+    },
+    {
+      "snapshotEvery": 100,
+      "streamEvents": 20000,
+      "p50ms": 1.83,
+      "eventsReplayed": 20203,
+      "rebuildSeconds": 8.0,
+      "auditProblems": 0
+    }
+  ]
+}

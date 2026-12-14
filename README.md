@@ -5,6 +5,8 @@ transfers, with CQRS, replay and consistency checks. Java 21, Spring Boot, Postg
 
 The point is not only to use event sourcing, but to show what it costs.
 
+![A recorded run: without the ordering lock the read model ends with wrong balances](docs/demo.gif)
+
 ## How it works
 
 ```
